@@ -1,5 +1,5 @@
 PA 5: Scare Games
-Author: Grace Swartz (2414391, gswartz@chapman.edu)
+Author: Grace Swartz
 Class: CPSC350-02
 Files: Monster.h, Monster.cpp, TournamentNode.h, TournamentTree.h, RunScareGame.h, main.cpp, monsters.txt, README.txt, tournament.dot
 Date Submitted: 11/23/24
